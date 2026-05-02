@@ -8,7 +8,7 @@ import { getAuth, GoogleAuthProvider } from "https://www.gstatic.com/firebasejs/
 // Your web app's Firebase configuration
 // For Firebase JS SDK v7.20.0 and later, measurementId is optional
 const firebaseConfig = {
-  apiKey: "AIzaSyAwr68ekHFgGQJhVNOKNZ25ElRU9I4caHo",
+  apiKey: "API_KEY",
   authDomain: "collab-2003c.firebaseapp.com",
   databaseURL: "https://collab-2003c-default-rtdb.firebaseio.com",
   projectId: "collab-2003c",
